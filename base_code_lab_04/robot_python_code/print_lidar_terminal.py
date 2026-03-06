@@ -76,3 +76,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+#ython print_lidar_terminal.py --sample-rays 10 --local-ip 192.168.8.125 --arduino-ip 192.168.8.189
